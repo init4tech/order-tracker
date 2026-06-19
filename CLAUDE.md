@@ -38,6 +38,12 @@ crates/tracker-server/ - signet-tracker-server: HTTP/WS API server (lib + bin)
   src/ws/
     handlers.rs - Axum WebSocket upgrade handlers for single-order and all-orders endpoints
     messages.rs - OrderFilter, StatusFilter for WS client filtering
+  examples/tui/ - Terminal UI client (ratatui + crossterm) subscribing to the all-orders WS endpoint
+    main.rs - Entry point: WS connection, terminal setup, key + WS message event loop
+    app.rs - App state (orders keyed by hash, table selection, running/connected flags)
+    ui.rs - ratatui rendering (order list table, detail pane, help bar)
+  examples/web/ - Single-page web client subscribing to the all-orders WS endpoint
+    index.html - Live order table with expandable per-order diagnostics
 ```
 
 ## Build & Run

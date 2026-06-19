@@ -4,13 +4,13 @@ Terminal UI for monitoring Signet orders via the tracker server's WebSocket endp
 
 ## Prerequisites
 
-The tracker server must be running. It requires several environment variables (example values for Parmigiana testnet):
+The tracker server must be running. It requires several environment variables (example values for Gouda testnet):
 
 ```sh
-export HOST_RPC_URL=https://host-rpc.parmigiana.signet.sh
-export ROLLUP_RPC_URL=wss://rpc.parmigiana.signet.sh
-export TX_POOL_URL=https://transactions.parmigiana.signet.sh
-export CHAIN_NAME=parmigiana
+export HOST_RPC_URL=https://host-rpc.gouda.signet.sh
+export ROLLUP_RPC_URL=wss://rpc.gouda.signet.sh
+export TX_POOL_URL=https://transactions.gouda.signet.sh
+export CHAIN_NAME=gouda
 # optional: TRACKER_PORT (defaults to 8019)
 
 cargo run -p signet-tracker-server
